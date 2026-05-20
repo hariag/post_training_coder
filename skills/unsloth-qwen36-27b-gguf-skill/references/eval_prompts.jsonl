@@ -1,0 +1,5 @@
+{"id": "arith_1", "prompt": "1+1=", "expect_contains_any": ["2"]}
+{"id": "arith_2", "prompt": "2+2=", "expect_contains_any": ["4"]}
+{"id": "lora_def", "prompt": "请用一句话说明什么是 LoRA。", "expect_contains_any": ["LoRA", "低秩", "适配"]}
+{"id": "code_add", "prompt": "写一个 Python 函数 add(a, b)，只输出代码。", "expect_contains_any": ["def add", "return"]}
+{"id": "agent_debug", "prompt": "一个 Docker 容器启动后端口不通，请列出前三个排查步骤。", "expect_contains_any": ["端口", "日志", "docker"]}

@@ -1,0 +1,15 @@
+# Data directories (large, machine-specific)
+data/raw/
+data/output/
+data/augmented/
+data/mixed/
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Keep data/ directory structure
+!data/.gitkeep
